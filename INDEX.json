@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr1-real-code-repair-process-2026-12-01",
+  "seal": "OMEGA-000001575",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T17:14:00Z",
+  "sealed_merkle_root": "92d8f09ee50897a6c9c6526c7dc9f05a7fbc3fc736f23a839657cd1e7ccbf93e",
+  "root_matches": true,
+  "study_verdict": "REAL_CODE_REPAIR_PROCESS_IMPROVEMENT_SUPPORTED"
+ }
+]

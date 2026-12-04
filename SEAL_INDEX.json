@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr1-real-code-repair-process-2026-12-01": {
+   "seal_label": "OMEGA-000001575",
+   "seal_number": 1575,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "92d8f09ee50897a6c9c6526c7dc9f05a7fbc3fc736f23a839657cd1e7ccbf93e",
+   "verifier": "verify_ksr_1_offline.py: exit 0 \u00b7 19/19 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_0909fddaae9b498580967343",
+   "sealed_at": "2026-12-01T17:14:00Z",
+   "bundle": "https://clawx.click/evidence/ksr1-real-code-repair-process-2026-12-01/"
+  }
+ }
+}
